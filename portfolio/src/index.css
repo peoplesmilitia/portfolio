@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #09090b;
+  color: #f4f4f5;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.scanlines {
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.35) 0px,
+    rgba(0, 0, 0, 0.35) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+@keyframes scanbeam {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(450%);
+  }
+}
+
+.animate-scanbeam {
+  animation: scanbeam 3s linear infinite;
+}
+
+@keyframes holo-glitch {
+  0%, 92%, 100% {
+    transform: translate(0, 0);
+    opacity: 0.85;
+  }
+  93% {
+    transform: translate(-3px, 1px);
+    opacity: 0.72;
+  }
+  95% {
+    transform: translate(3px, -1px);
+    opacity: 0.9;
+  }
+  97% {
+    transform: translate(0, 0);
+    opacity: 0.85;
+  }
+}
+
+.animate-holo {
+  animation: holo-glitch 4.5s infinite;
+}
+
+.holo-chromatic {
+  filter: contrast(1.25) brightness(1.1) saturate(0) sepia(1) hue-rotate(115deg)
+    saturate(3) drop-shadow(-2px 0 0 rgba(34, 211, 238, 0.55))
+    drop-shadow(2px 0 0 rgba(16, 185, 129, 0.55));
+}
