@@ -9,6 +9,8 @@ import {
   Code2,
   GraduationCap,
   Award,
+  FileText,
+  BadgeCheck,
 } from 'lucide-react'
 import profileImg from './assets/profile.png'
 
@@ -104,6 +106,53 @@ const PROJECTS = [
   },
 ]
 
+const CERTIFICATIONS = [
+  {
+    title: 'Introduction to Containers w/ Docker, Kubernetes & OpenShift',
+    issuer: 'IBM • Coursera',
+    date: 'Aug 2026',
+    url: '',
+  },
+  {
+    title: 'The Full Stack',
+    issuer: 'Meta • Coursera',
+    date: 'Aug 2026',
+    url: '',
+  },
+  {
+    title: 'Django Application Development with SQL and Databases',
+    issuer: 'IBM • Coursera',
+    date: 'Aug 2026',
+    url: '',
+  },
+  {
+    title: 'Developing Back-End Apps with Node.js and Express',
+    issuer: 'IBM • Coursera',
+    date: 'Jul 2026',
+    url: '',
+  },
+  {
+    title: 'Developing Front-End Apps with React',
+    issuer: 'IBM • Coursera',
+    date: 'Jun 2026',
+    url: '',
+  },
+  {
+    title: 'Introduction to Cloud Computing',
+    issuer: 'IBM • Coursera',
+    date: 'Jun 2026',
+    url: '',
+  },
+]
+
+const HONOURS = [
+  {
+    title: "Dean's Honour Roll (3x)",
+    issuer: 'Northern Alberta Institute of Technology',
+    detail: 'Software Development Diploma • Academic Excellence Recognition',
+  },
+]
+
 const CATEGORIES = ['All', 'Full-Stack', '.NET', 'Mobile', 'Data']
 
 const EMAIL = 'avi8a3@gmail.com'
@@ -162,6 +211,9 @@ export default function App() {
             <a href="#about" className="hover:text-white transition-colors">
               About
             </a>
+            <a href="#credentials" className="hover:text-white transition-colors">
+              Credentials
+            </a>
             <a href="#contact" className="hover:text-white transition-colors">
               Contact
             </a>
@@ -212,116 +264,134 @@ export default function App() {
                 <LinkedinIcon className="h-4 w-4" />
                 LinkedIn
               </a>
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-5 py-2.5 text-sm font-medium text-zinc-200 hover:border-emerald-500/40 hover:text-emerald-300 transition-colors"
+              >
+                <FileText className="h-4 w-4" />
+                Resume
+              </a>
+              <a
+                href="#credentials"
+                className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-5 py-2.5 text-sm font-medium text-zinc-200 hover:border-emerald-500/40 hover:text-emerald-300 transition-colors"
+              >
+                <BadgeCheck className="h-4 w-4" />
+                Credentials
+              </a>
             </div>
           </div>
 
           <div className="md:col-span-5 flex flex-col items-center md:items-end">
-            <button
-              type="button"
-              onClick={() => setIsHolo((prev) => !prev)}
-              onMouseMove={handleMouseMove}
-              onMouseLeave={handleMouseLeave}
-              aria-label={isHolo ? 'Show actual photo' : 'Show hologram mode'}
-              style={{
-                transform: `perspective(900px) rotateX(${tilt.rotateX}deg) rotateY(${tilt.rotateY}deg)`,
-                transition: tilt.active
-                  ? 'transform 0.08s ease-out'
-                  : 'transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)',
-                transformStyle: 'preserve-3d',
-              }}
-              className={`relative w-72 sm:w-80 rounded-3xl border p-3 text-left cursor-pointer backdrop-blur-md transition-colors duration-300 ${
-                isHolo
-                  ? 'border-emerald-400/50 bg-emerald-950/15 shadow-[0_25px_70px_-12px_rgba(16,185,129,0.5)]'
-                  : 'border-zinc-800 bg-zinc-900/60 shadow-[0_25px_60px_-15px_rgba(16,185,129,0.22)]'
-              }`}
-            >
-              <div
-                className={`pointer-events-none absolute -inset-px rounded-3xl bg-gradient-to-br from-cyan-400/25 via-transparent to-emerald-400/25 transition-opacity duration-500 ${
-                  isHolo ? 'opacity-100' : 'opacity-20'
-                }`}
-              />
-
-              <div
-                className={`relative aspect-[4/5] overflow-hidden rounded-2xl border bg-zinc-950 transition-colors duration-300 ${
-                  isHolo ? 'border-emerald-400/40' : 'border-zinc-800/80'
+            <div className="flex w-72 sm:w-80 flex-col items-center">
+              <button
+                type="button"
+                onClick={() => setIsHolo((prev) => !prev)}
+                onMouseMove={handleMouseMove}
+                onMouseLeave={handleMouseLeave}
+                aria-label={isHolo ? 'Show actual photo' : 'Show hologram mode'}
+                style={{
+                  transform: `perspective(900px) rotateX(${tilt.rotateX}deg) rotateY(${tilt.rotateY}deg)`,
+                  transition: tilt.active
+                    ? 'transform 0.08s ease-out'
+                    : 'transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)',
+                  transformStyle: 'preserve-3d',
+                }}
+                className={`relative w-full rounded-3xl border p-3 text-left cursor-pointer backdrop-blur-md transition-colors duration-300 ${
+                  isHolo
+                    ? 'border-emerald-400/50 bg-emerald-950/15 shadow-[0_25px_70px_-12px_rgba(16,185,129,0.5)]'
+                    : 'border-zinc-800 bg-zinc-900/60 shadow-[0_25px_60px_-15px_rgba(16,185,129,0.22)]'
                 }`}
               >
-                <span
-                  className={`pointer-events-none absolute left-2 top-2 z-20 h-4 w-4 border-l-2 border-t-2 border-cyan-300/90 transition-opacity duration-300 ${
-                    isHolo ? 'opacity-100' : 'opacity-0'
-                  }`}
-                />
-                <span
-                  className={`pointer-events-none absolute right-2 top-2 z-20 h-4 w-4 border-r-2 border-t-2 border-cyan-300/90 transition-opacity duration-300 ${
-                    isHolo ? 'opacity-100' : 'opacity-0'
-                  }`}
-                />
-                <span
-                  className={`pointer-events-none absolute bottom-2 left-2 z-20 h-4 w-4 border-l-2 border-b-2 border-emerald-400/90 transition-opacity duration-300 ${
-                    isHolo ? 'opacity-100' : 'opacity-0'
-                  }`}
-                />
-                <span
-                  className={`pointer-events-none absolute bottom-2 right-2 z-20 h-4 w-4 border-r-2 border-b-2 border-emerald-400/90 transition-opacity duration-300 ${
-                    isHolo ? 'opacity-100' : 'opacity-0'
-                  }`}
-                />
-
-                <img
-                  src={profileImg}
-                  alt="Aviral Singh Chhachhiya"
-                  className={`h-full w-full object-cover transition-all duration-500 ${
-                    isHolo
-                      ? 'animate-holo holo-chromatic opacity-85'
-                      : 'opacity-100'
+                <div
+                  className={`pointer-events-none absolute -inset-px rounded-3xl bg-gradient-to-br from-cyan-400/25 via-transparent to-emerald-400/25 transition-opacity duration-500 ${
+                    isHolo ? 'opacity-100' : 'opacity-20'
                   }`}
                 />
 
                 <div
-                  className={`pointer-events-none absolute inset-0 bg-gradient-to-t from-emerald-500/30 via-cyan-400/10 to-transparent transition-opacity duration-500 ${
-                    isHolo ? 'opacity-100' : 'opacity-0'
+                  className={`relative aspect-[4/5] overflow-hidden rounded-2xl border bg-zinc-950 transition-colors duration-300 ${
+                    isHolo ? 'border-emerald-400/40' : 'border-zinc-800/80'
                   }`}
-                />
-
-                <div
-                  className={`scanlines pointer-events-none absolute inset-0 transition-opacity duration-500 ${
-                    isHolo ? 'opacity-70' : 'opacity-0'
-                  }`}
-                />
-
-                <div
-                  className={`animate-scanbeam pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-transparent via-cyan-300/30 to-transparent transition-opacity duration-300 ${
-                    isHolo ? 'opacity-100' : 'opacity-0'
-                  }`}
-                />
-
-                <div
-                  className="pointer-events-none absolute inset-0 transition-opacity duration-300"
-                  style={{
-                    opacity: tilt.active ? 1 : 0,
-                    background: `radial-gradient(circle at ${tilt.glareX}% ${tilt.glareY}%, rgba(255, 255, 255, 0.22) 0%, rgba(16, 185, 129, 0.14) 28%, rgba(34, 211, 238, 0.08) 48%, transparent 72%)`,
-                  }}
-                />
-
-                <div
-                  style={{ transform: 'translateZ(20px)' }}
-                  className="absolute bottom-3 left-3 z-20 inline-flex items-center gap-1.5 rounded-full border border-emerald-400/35 bg-zinc-950/85 px-3 py-1 font-mono text-[11px] text-zinc-200 backdrop-blur-sm"
                 >
-                  <MapPin className="h-3 w-3 text-emerald-400" />
-                  Edmonton, AB • MST
-                </div>
-              </div>
-            </button>
+                  <span
+                    className={`pointer-events-none absolute left-2 top-2 z-20 h-4 w-4 border-l-2 border-t-2 border-cyan-300/90 transition-opacity duration-300 ${
+                      isHolo ? 'opacity-100' : 'opacity-0'
+                    }`}
+                  />
+                  <span
+                    className={`pointer-events-none absolute right-2 top-2 z-20 h-4 w-4 border-r-2 border-t-2 border-cyan-300/90 transition-opacity duration-300 ${
+                      isHolo ? 'opacity-100' : 'opacity-0'
+                    }`}
+                  />
+                  <span
+                    className={`pointer-events-none absolute bottom-2 left-2 z-20 h-4 w-4 border-l-2 border-b-2 border-emerald-400/90 transition-opacity duration-300 ${
+                      isHolo ? 'opacity-100' : 'opacity-0'
+                    }`}
+                  />
+                  <span
+                    className={`pointer-events-none absolute bottom-2 right-2 z-20 h-4 w-4 border-r-2 border-b-2 border-emerald-400/90 transition-opacity duration-300 ${
+                      isHolo ? 'opacity-100' : 'opacity-0'
+                    }`}
+                  />
 
-            <div className="mt-4 flex flex-col items-center gap-1.5">
-              <div
-                className={`h-2.5 w-52 rounded-full blur-xl transition-colors duration-500 ${
-                  isHolo ? 'bg-emerald-400/35' : 'bg-emerald-500/15'
-                }`}
-              />
-              <span className="font-mono text-[10px] uppercase tracking-widest text-zinc-500">
-                {isHolo ? 'Click to reveal photo' : 'Click for hologram'}
-              </span>
+                  <img
+                    src={profileImg}
+                    alt="Aviral Singh Chhachhiya"
+                    className={`h-full w-full object-cover transition-all duration-500 ${
+                      isHolo
+                        ? 'animate-holo holo-chromatic opacity-85'
+                        : 'opacity-100'
+                    }`}
+                  />
+
+                  <div
+                    className={`pointer-events-none absolute inset-0 bg-gradient-to-t from-emerald-500/30 via-cyan-400/10 to-transparent transition-opacity duration-500 ${
+                      isHolo ? 'opacity-100' : 'opacity-0'
+                    }`}
+                  />
+
+                  <div
+                    className={`scanlines pointer-events-none absolute inset-0 transition-opacity duration-500 ${
+                      isHolo ? 'opacity-70' : 'opacity-0'
+                    }`}
+                  />
+
+                  <div
+                    className={`animate-scanbeam pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-transparent via-cyan-300/30 to-transparent transition-opacity duration-300 ${
+                      isHolo ? 'opacity-100' : 'opacity-0'
+                    }`}
+                  />
+
+                  <div
+                    className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+                    style={{
+                      opacity: tilt.active ? 1 : 0,
+                      background: `radial-gradient(circle at ${tilt.glareX}% ${tilt.glareY}%, rgba(255, 255, 255, 0.22) 0%, rgba(16, 185, 129, 0.14) 28%, rgba(34, 211, 238, 0.08) 48%, transparent 72%)`,
+                    }}
+                  />
+
+                  <div
+                    style={{ transform: 'translateZ(20px)' }}
+                    className="absolute bottom-3 left-3 z-20 inline-flex items-center gap-1.5 rounded-full border border-emerald-400/35 bg-zinc-950/85 px-3 py-1 font-mono text-[11px] text-zinc-200 backdrop-blur-sm"
+                  >
+                    <MapPin className="h-3 w-3 text-emerald-400" />
+                    Edmonton, AB • MST
+                  </div>
+                </div>
+              </button>
+
+              <div className="mt-4 flex flex-col items-center gap-1.5">
+                <div
+                  className={`h-2.5 w-52 rounded-full blur-xl transition-colors duration-500 ${
+                    isHolo ? 'bg-emerald-400/35' : 'bg-emerald-500/15'
+                  }`}
+                />
+                <span className="font-mono text-[10px] uppercase tracking-widest text-zinc-500">
+                  {isHolo ? 'Click to reveal photo' : 'Click for hologram'}
+                </span>
+              </div>
             </div>
           </div>
         </section>
@@ -425,7 +495,7 @@ export default function App() {
                 <p className="mt-4 text-sm leading-relaxed text-zinc-400">
                   I'm a Software Development student at NAIT based in Edmonton.
                   I focus on full-stack web apps, backend APIs, and
-                  cross-platform mobile development—and I like keeping code
+                  cross-platform mobile development, and I like keeping code
                   clean, readable, and practical.
                 </p>
               </div>
@@ -450,10 +520,6 @@ export default function App() {
                 <div className="mt-4 flex flex-wrap items-center gap-2 font-mono text-xs">
                   <span className="rounded-md border border-zinc-800 bg-zinc-950/80 px-2.5 py-1 text-zinc-300">
                     GPA: <span className="text-emerald-400">{GPA}</span>
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-emerald-300">
-                    <Award className="h-3.5 w-3.5" />
-                    Dean's Honour Roll (3x)
                   </span>
                 </div>
               </div>
@@ -494,12 +560,108 @@ export default function App() {
           </div>
         </section>
 
+        <section id="credentials" className="py-16 border-t border-zinc-800/80">
+          <div>
+            <p className="font-mono text-xs uppercase tracking-widest text-emerald-400">
+              03 // Certifications & Honours
+            </p>
+            <h2 className="mt-2 text-2xl font-bold tracking-tight text-white">
+              Credentials & Recognition
+            </h2>
+          </div>
+
+          <div className="mt-8 space-y-8">
+            <div>
+              <p className="mb-3 font-mono text-xs uppercase tracking-wider text-zinc-500">
+                Honours
+              </p>
+              <div className="grid gap-4">
+                {HONOURS.map((honour) => (
+                  <div
+                    key={honour.title}
+                    className="flex flex-col gap-4 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-5 sm:flex-row sm:items-center sm:justify-between"
+                  >
+                    <div className="flex items-start gap-4">
+                      <div className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 p-2.5 text-emerald-400">
+                        <Award className="h-5 w-5" />
+                      </div>
+                      <div>
+                        <h3 className="text-base font-semibold text-white">
+                          {honour.title}
+                        </h3>
+                        <p className="text-sm text-zinc-400">{honour.issuer}</p>
+                        <p className="mt-1 font-mono text-xs text-emerald-300">
+                          {honour.detail}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div className="mb-3 flex items-center justify-between gap-4">
+                <p className="font-mono text-xs uppercase tracking-wider text-zinc-500">
+                  Selected Certifications (6 of 15)
+                </p>
+                <a
+                  href="https://www.linkedin.com/in/aviral-singh-chhachhiya/details/certifications/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-400 hover:text-emerald-300 transition-colors"
+                >
+                  View all on LinkedIn
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              </div>
+
+              <div className="grid gap-4 sm:grid-cols-2">
+                {CERTIFICATIONS.map((cert) => (
+                  <div
+                    key={cert.title}
+                    className="flex items-start justify-between gap-4 rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-5 transition-colors hover:border-emerald-500/40 hover:bg-zinc-900/70"
+                  >
+                    <div className="flex items-start gap-3">
+                      <div className="rounded-lg border border-zinc-800 bg-zinc-950 p-2 text-emerald-400">
+                        <BadgeCheck className="h-4 w-4" />
+                      </div>
+                      <div>
+                        <h3 className="text-sm font-semibold text-white">
+                          {cert.title}
+                        </h3>
+                        <p className="mt-0.5 text-xs text-zinc-400">
+                          {cert.issuer}
+                        </p>
+                        <p className="mt-1 font-mono text-[11px] text-zinc-500">
+                          Issued {cert.date}
+                        </p>
+                      </div>
+                    </div>
+                    {cert.url && (
+                      <a
+                        href={cert.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`View ${cert.title} credential`}
+                        className="text-zinc-400 hover:text-emerald-400 transition-colors"
+                      >
+                        <ExternalLink className="h-4 w-4" />
+                      </a>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
         <footer
           id="contact"
           className="border-t border-zinc-800/80 py-16 text-center"
         >
           <p className="font-mono text-xs uppercase tracking-widest text-emerald-400">
-            03 // Contact
+            04 // Contact
           </p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white">
             Let's Connect
