@@ -18,6 +18,7 @@ import {
   KeyRound,
   Workflow,
   Sparkles,
+  BarChart3,
 } from 'lucide-react'
 import profileImg from './assets/profile.png'
 
@@ -149,6 +150,16 @@ const STACK_GROUPS = [
     ],
   },
   {
+    category: 'Data Science',
+    icon: BarChart3,
+    items: [
+      { name: 'Pandas', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg' },
+      { name: 'NumPy', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg' },
+      { name: 'Matplotlib', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg' },
+      { name: 'Jupyter', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg' },
+    ],
+  },
+  {
     category: 'Data & Auth',
     icon: Database,
     items: [
@@ -164,6 +175,7 @@ const STACK_GROUPS = [
     icon: Workflow,
     items: [
       { name: 'Git', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg' },
+      { name: 'xUnit', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg' },
       { name: 'pytest', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg' },
       { name: 'Vitest', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg' },
       { name: 'Postman', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg' },
@@ -308,7 +320,7 @@ export default function App() {
   return (
     <div className="min-h-screen text-zinc-100 selection:bg-emerald-500/30 selection:text-emerald-200">
       <header className="sticky top-0 z-50 border-b border-zinc-800/80 bg-zinc-950/75 backdrop-blur-md">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
           <a
             href="#"
             className="font-mono text-sm font-semibold tracking-tight text-white hover:text-emerald-400 transition-colors"
@@ -332,7 +344,7 @@ export default function App() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-5xl px-6">
+      <main className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <section className="grid gap-12 py-20 md:grid-cols-12 md:items-center md:py-28">
           <div className="md:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 font-mono text-xs text-emerald-400">
@@ -340,62 +352,70 @@ export default function App() {
               Open to Summer 2027 Internships
             </div>
 
-            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
-              Hey, I'm Aviral.
-            </h1>
+            <div className="space-y-3">
+              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                Hey, I&apos;m <span className="text-emerald-400">Aviral</span>.
+              </h1>
+              <p className="font-mono text-sm text-zinc-400 sm:text-base">
+                Software Development Student at NAIT
+              </p>
+            </div>
 
-            <p className="max-w-lg text-base leading-relaxed text-zinc-400">
-              I enjoy coding as a hobby and love building projects from scratch
-              to bring ideas to life. When I'm not coding, you'll find me gaming
-              :)
+            <p className="max-w-xl text-base leading-relaxed text-zinc-400">
+              I enjoy coding as a hobby and love building projects from scratch to bring ideas to life across full stack web apps, backend APIs, and mobile apps. When I&apos;m not writing code or digging into data, you&apos;ll probably find me gaming :)
             </p>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
-              <a
-                href="#projects"
-                className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-medium text-zinc-950 hover:bg-emerald-400 transition-colors"
-              >
-                View Projects
-              </a>
-              <a
-                href="https://github.com/peoplesmilitia"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-5 py-2.5 text-sm font-medium text-zinc-200 hover:border-zinc-700 hover:bg-zinc-900 transition-colors"
-              >
-                <GithubIcon className="h-4 w-4" />
-                GitHub
-              </a>
-              <a
-                href="https://www.linkedin.com/in/aviral-singh-chhachhiya/"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-5 py-2.5 text-sm font-medium text-zinc-200 hover:border-zinc-700 hover:bg-zinc-900 transition-colors"
-              >
-                <LinkedinIcon className="h-4 w-4" />
-                LinkedIn
-              </a>
-              <a
-                href="/resume.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-5 py-2.5 text-sm font-medium text-zinc-200 hover:border-emerald-500/40 hover:text-emerald-300 transition-colors"
-              >
-                <FileText className="h-4 w-4" />
-                Resume
-              </a>
-              <a
-                href="#credentials"
-                className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-5 py-2.5 text-sm font-medium text-zinc-200 hover:border-emerald-500/40 hover:text-emerald-300 transition-colors"
-              >
-                <BadgeCheck className="h-4 w-4" />
-                Credentials
-              </a>
+            <div className="flex flex-col gap-3 pt-2">
+              <div className="flex flex-wrap items-center gap-3">
+                <a
+                  href="#projects"
+                  className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-medium text-zinc-950 hover:bg-emerald-400 transition-colors"
+                >
+                  View Projects
+                </a>
+                <a
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-5 py-2.5 text-sm font-medium text-emerald-300 hover:bg-emerald-500/20 transition-colors"
+                >
+                  <FileText className="h-4 w-4" />
+                  Resume
+                </a>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2.5">
+                <a
+                  href="https://github.com/peoplesmilitia"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-4 py-2 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white transition-colors"
+                >
+                  <GithubIcon className="h-3.5 w-3.5" />
+                  GitHub
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/aviral-singh-chhachhiya/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-4 py-2 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white transition-colors"
+                >
+                  <LinkedinIcon className="h-3.5 w-3.5" />
+                  LinkedIn
+                </a>
+                <a
+                  href="#credentials"
+                  className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-900/60 px-4 py-2 text-xs font-medium text-zinc-300 hover:border-emerald-500/40 hover:text-emerald-300 transition-colors"
+                >
+                  <BadgeCheck className="h-3.5 w-3.5" />
+                  Credentials
+                </a>
+              </div>
             </div>
           </div>
 
           <div className="md:col-span-5 flex flex-col items-center md:items-end">
-            <div className="flex w-72 sm:w-80 flex-col items-center">
+            <div className="flex w-full max-w-[18rem] sm:max-w-xs flex-col items-center">
               <button
                 type="button"
                 onClick={() => setIsHolo((prev) => !prev)}
@@ -609,8 +629,8 @@ export default function App() {
         </section>
 
         <section id="about" className="py-16 border-t border-zinc-800/80">
-          <div className="grid gap-8 md:grid-cols-12 md:items-start">
-            <div className="md:col-span-5 space-y-5">
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
+            <div className="lg:col-span-5 space-y-5">
               <div>
                 <p className="font-mono text-xs uppercase tracking-widest text-emerald-400">
                   02 // About & Stack
@@ -618,12 +638,14 @@ export default function App() {
                 <h2 className="mt-2 text-2xl font-bold tracking-tight text-white">
                   What I Build With
                 </h2>
-                <p className="mt-4 text-sm leading-relaxed text-zinc-400">
-                  I'm a Software Development student at NAIT based in Edmonton.
-                  I focus on full-stack web apps, backend APIs, and
-                  cross-platform mobile development, and I like keeping code
-                  clean, readable, and practical.
-                </p>
+                <div className="mt-4 max-w-xl space-y-4 text-zinc-400 leading-relaxed">
+                  <p>
+                    I&apos;m a Software Development student at NAIT based in Edmonton, looking for a Summer 2027 internship.
+                  </p>
+                  <p>
+                    I build full stack web apps, backend APIs, and cross platform mobile apps, and I also enjoy digging into data analysis and writing tests that keep things reliable. Most of my work lives in C#, Python, and JavaScript, and I like keeping code clean, readable, and practical.
+                  </p>
+                </div>
               </div>
 
               <div className="rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-5">
@@ -651,7 +673,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="md:col-span-7 overflow-hidden rounded-2xl border border-zinc-800/80 bg-zinc-950/90 shadow-lg">
+            <div className="lg:col-span-7 overflow-hidden rounded-2xl border border-zinc-800/80 bg-zinc-950/90 shadow-lg">
               <div className="flex items-center gap-2 border-b border-zinc-800/80 bg-zinc-900/60 px-4 py-3 font-mono text-xs text-zinc-400 sm:text-sm">
                 <Terminal className="h-4 w-4 text-emerald-400" />
                 <span>peoplesmilitia@stack ~ %</span>
