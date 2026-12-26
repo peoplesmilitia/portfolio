@@ -17,6 +17,7 @@ import {
   ShieldCheck,
   KeyRound,
   Workflow,
+  Sparkles,
 } from 'lucide-react'
 import profileImg from './assets/profile.png'
 
@@ -159,14 +160,14 @@ const STACK_GROUPS = [
     ],
   },
   {
-    category: 'Tools',
+    category: 'Daily Tools',
     icon: Workflow,
     items: [
       { name: 'Git', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg' },
-      { name: 'GitHub Actions', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg' },
-      { name: 'xUnit', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg' },
+      { name: 'pytest', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg' },
       { name: 'Vitest', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg' },
       { name: 'Postman', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg' },
+      { name: 'Gemini', icon: Sparkles, color: 'text-sky-400' },
     ],
   },
 ]
