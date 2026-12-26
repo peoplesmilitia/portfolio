@@ -6,11 +6,17 @@ import {
   MapPin,
   ExternalLink,
   Terminal,
-  Code2,
   GraduationCap,
   Award,
   FileText,
   BadgeCheck,
+  Image as ImageIcon,
+  Braces,
+  Database,
+  Server,
+  ShieldCheck,
+  KeyRound,
+  Workflow,
 } from 'lucide-react'
 import profileImg from './assets/profile.png'
 
@@ -53,56 +59,115 @@ const PROJECTS = [
   {
     title: 'EarthBnB',
     category: 'Full-Stack',
+    tagline: 'JWT Auth • Property Search • Host Analytics',
     description:
       'Full-stack rental booking platform featuring JWT authentication, property search & filtering, booking availability, and host analytics.',
     stack: ['Django REST', 'React', 'SQLite', 'JWT'],
     github: 'https://github.com/peoplesmilitia/earthbnb-django-react',
     demo: '',
+    preview: '/previews/earthbnb.gif',
   },
   {
     title: 'Northwind Inventory System',
     category: '.NET',
+    tagline: 'CRUD • Relational Data • EF Core',
     description:
       'Inventory management application built with .NET and Entity Framework Core for handling products, categories, and relational data operations.',
     stack: ['.NET', 'EF Core', 'C#', 'SQL Server'],
     github: 'https://github.com/peoplesmilitia/northwind-inventory-dotnet-efcore',
     demo: '',
+    preview: '/previews/northwind.gif',
   },
   {
     title: 'Event gRPC Microservice',
     category: '.NET',
+    tagline: 'Distributed Service • Strongly-Typed RPC',
     description:
       'Lightweight distributed microservice using .NET and gRPC for fast, strongly-typed service-to-service communication.',
     stack: ['.NET', 'gRPC', 'C#', 'Protobuf'],
     github: 'https://github.com/peoplesmilitia/event-grpc-microservice-dotnet',
     demo: '',
+    preview: '/previews/grpc.gif',
   },
   {
     title: 'Gig Economy Tracker',
     category: 'Mobile',
+    tagline: 'Offline-First Sync • Earnings & Proof Records',
     description:
       'Cross-platform mobile app for tracking gig work, earnings, and proof records with token-based auth and offline-first sync.',
     stack: ['React Native', 'Expo', 'AsyncStorage', 'REST API'],
     github: 'https://github.com/peoplesmilitia/gig-tracker-react-native',
     demo: '',
+    preview: '/previews/gig-economy-ui.gif',
   },
   {
     title: 'IMDb Revenue Analysis',
     category: 'Data',
+    tagline: 'Exploratory Data Analysis • Top 1,000 Films',
     description:
       'Exploratory data analysis examining box office revenue and critic reviews across genres in the IMDb Top 1,000 dataset.',
     stack: ['Python', 'pandas', 'NumPy', 'Matplotlib'],
     github: 'https://github.com/peoplesmilitia/imdb-revenue-analysis-python',
     demo: '',
+    preview: '/previews/Movie_Genre.gif',
   },
   {
     title: 'MAUI Blazor Hybrid App',
     category: '.NET',
+    tagline: 'Native Device APIs • SecureStorage Auth',
     description:
       'Cross-platform hybrid app combining .NET MAUI and Blazor with native device integrations, SecureStorage auth flows, and theme preferences.',
     stack: ['.NET MAUI', 'Blazor Hybrid', 'C#'],
     github: 'https://github.com/peoplesmilitia/MAUI-Blazor-Hybrid-app',
     demo: '',
+    preview: '/previews/Maui-blazor.gif',
+  },
+]
+
+const STACK_GROUPS = [
+  {
+    category: 'Languages',
+    icon: Braces,
+    items: [
+      { name: 'C#', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg' },
+      { name: 'Python', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg' },
+      { name: 'JavaScript', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg' },
+      { name: 'SQL', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg' },
+    ],
+  },
+  {
+    category: 'Backend & Web',
+    icon: Server,
+    items: [
+      { name: '.NET', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg' },
+      { name: 'gRPC', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grpc/grpc-plain.svg', invert: true },
+      { name: 'Django', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg', invert: true },
+      { name: 'React', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
+      { name: 'Blazor', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blazor/blazor-original.svg' },
+      { name: 'React Native', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
+    ],
+  },
+  {
+    category: 'Data & Auth',
+    icon: Database,
+    items: [
+      { name: 'EF Core', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg' },
+      { name: 'SQL Server', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg', invert: true },
+      { name: 'SQLite', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg' },
+      { name: 'JWT', icon: KeyRound, color: 'text-amber-400' },
+      { name: 'OIDC', icon: ShieldCheck, color: 'text-emerald-400' },
+    ],
+  },
+  {
+    category: 'Tools',
+    icon: Workflow,
+    items: [
+      { name: 'Git', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg' },
+      { name: 'GitHub Actions', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg' },
+      { name: 'xUnit', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg' },
+      { name: 'Vitest', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg' },
+      { name: 'Postman', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg' },
+    ],
   },
 ]
 
@@ -157,6 +222,51 @@ const CATEGORIES = ['All', 'Full-Stack', '.NET', 'Mobile', 'Data']
 
 const EMAIL = 'avi8a3@gmail.com'
 const GPA = '3.84 / 4.0'
+
+function ProjectPreview({ project }) {
+  const [imgError, setImgError] = useState(false)
+  const isPortrait = project.preview.includes('gig-economy-ui')
+
+  return (
+    <div className="overflow-hidden rounded-2xl border border-zinc-800/80 bg-zinc-950/90 shadow-lg">
+      <div className="flex items-center justify-between border-b border-zinc-800/80 bg-zinc-900/60 px-3.5 py-2.5">
+        <div className="flex items-center gap-1.5">
+          <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
+          <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
+          <span className="h-2.5 w-2.5 rounded-full bg-emerald-500/70" />
+        </div>
+        <span className="font-mono text-[10px] text-zinc-500 truncate max-w-[70%]">
+          {project.preview.replace('/previews/', '')}
+        </span>
+      </div>
+
+      <div className="relative aspect-video w-full overflow-hidden bg-zinc-950">
+        {!imgError ? (
+          <img
+            src={project.preview}
+            alt={`${project.title} preview`}
+            onError={() => setImgError(true)}
+            className={`h-full w-full transition-transform duration-500 group-hover:scale-[1.03] ${
+              isPortrait ? 'object-contain' : 'object-cover'
+            }`}
+          />
+        ) : (
+          <div className="flex h-full w-full flex-col items-center justify-center gap-2 p-6 text-center">
+            <div className="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 text-emerald-400">
+              <ImageIcon className="h-5 w-5" />
+            </div>
+            <p className="font-mono text-xs text-zinc-400">
+              Preview coming soon
+            </p>
+            <p className="font-mono text-[10px] text-zinc-600">
+              Drop file at public{project.preview}
+            </p>
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
 
 export default function App() {
   const [activeCategory, setActiveCategory] = useState('All')
@@ -424,58 +534,73 @@ export default function App() {
             </div>
           </div>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredProjects.map((project) => (
+          <div className="mt-10 space-y-6">
+            {filteredProjects.map((project, index) => (
               <article
                 key={project.title}
-                className="group flex flex-col justify-between rounded-2xl border border-zinc-800/80 bg-zinc-900/40 p-6 transition-all hover:border-emerald-500/40 hover:bg-zinc-900/70"
+                className="group grid gap-8 rounded-3xl border border-zinc-800/80 bg-zinc-900/40 p-6 transition-all hover:border-emerald-500/40 hover:bg-zinc-900/65 md:grid-cols-12 md:items-center md:p-8"
               >
-                <div>
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="rounded-lg border border-zinc-800 bg-zinc-950 p-2 text-emerald-400">
-                      <Code2 className="h-4 w-4" />
+                <div className="md:col-span-6 flex flex-col justify-between space-y-5">
+                  <div className="space-y-3">
+                    <div className="flex items-center gap-2 font-mono text-xs text-emerald-400">
+                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                      <span>{project.category}</span>
+                      <span className="text-zinc-600">•</span>
+                      <span className="text-zinc-500">
+                        {String(index + 1).padStart(2, '0')} / {String(filteredProjects.length).padStart(2, '0')}
+                      </span>
                     </div>
-                    <div className="flex items-center gap-3 text-zinc-400">
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`${project.title} GitHub`}
-                        className="hover:text-emerald-400 transition-colors"
-                      >
-                        <GithubIcon className="h-4 w-4" />
-                      </a>
-                      {project.demo && (
-                        <a
-                          href={project.demo}
-                          target="_blank"
-                          rel="noreferrer"
-                          aria-label={`${project.title} Live Demo`}
-                          className="hover:text-emerald-400 transition-colors"
-                        >
-                          <ExternalLink className="h-4 w-4" />
-                        </a>
-                      )}
-                    </div>
+
+                    <h3 className="text-2xl font-bold tracking-tight text-white group-hover:text-emerald-300 transition-colors sm:text-3xl">
+                      {project.title}
+                    </h3>
+
+                    <p className="font-mono text-xs text-zinc-400">
+                      {project.tagline}
+                    </p>
+
+                    <p className="text-sm leading-relaxed text-zinc-400">
+                      {project.description}
+                    </p>
                   </div>
 
-                  <h3 className="mt-4 text-lg font-semibold text-white group-hover:text-emerald-300 transition-colors">
-                    {project.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-zinc-400">
-                    {project.description}
-                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {project.stack.map((tech) => (
+                      <span
+                        key={tech}
+                        className="rounded-md border border-zinc-800 bg-zinc-950/80 px-2.5 py-1 font-mono text-[11px] text-zinc-300"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-3 pt-1">
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-4 py-2 text-xs font-medium text-zinc-950 hover:bg-emerald-400 transition-colors"
+                      >
+                        Live Demo
+                        <ExternalLink className="h-3.5 w-3.5" />
+                      </a>
+                    )}
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full border border-zinc-700 bg-zinc-950/80 px-4 py-2 text-xs font-medium text-zinc-200 hover:border-emerald-500/40 hover:text-emerald-300 transition-colors"
+                    >
+                      <GithubIcon className="h-3.5 w-3.5" />
+                      View Source
+                    </a>
+                  </div>
                 </div>
 
-                <div className="mt-6 flex flex-wrap gap-2">
-                  {project.stack.map((tech) => (
-                    <span
-                      key={tech}
-                      className="rounded-md border border-zinc-800 bg-zinc-950/80 px-2.5 py-1 font-mono text-[11px] text-zinc-300"
-                    >
-                      {tech}
-                    </span>
-                  ))}
+                <div className="md:col-span-6">
+                  <ProjectPreview project={project} />
                 </div>
               </article>
             ))}
@@ -525,36 +650,46 @@ export default function App() {
               </div>
             </div>
 
-            <div className="md:col-span-7 overflow-hidden rounded-2xl border border-zinc-800/80 bg-zinc-950/90 font-mono text-xs sm:text-sm">
-              <div className="flex items-center gap-2 border-b border-zinc-800/80 bg-zinc-900/60 px-4 py-3 text-zinc-400">
+            <div className="md:col-span-7 overflow-hidden rounded-2xl border border-zinc-800/80 bg-zinc-950/90 shadow-lg">
+              <div className="flex items-center gap-2 border-b border-zinc-800/80 bg-zinc-900/60 px-4 py-3 font-mono text-xs text-zinc-400 sm:text-sm">
                 <Terminal className="h-4 w-4 text-emerald-400" />
                 <span>peoplesmilitia@stack ~ %</span>
+                <span className="inline-block h-3.5 w-2 bg-emerald-400/80 animate-pulse" />
               </div>
-              <div className="space-y-4 p-6 leading-relaxed">
-                <div>
-                  <span className="text-emerald-400">Languages:</span>{' '}
-                  <span className="text-zinc-300">
-                    C#, Python, JavaScript, SQL
-                  </span>
-                </div>
-                <div>
-                  <span className="text-emerald-400">Backend & Web:</span>{' '}
-                  <span className="text-zinc-300">
-                    .NET, gRPC, Django, React, Blazor, React Native
-                  </span>
-                </div>
-                <div>
-                  <span className="text-emerald-400">Data & Auth:</span>{' '}
-                  <span className="text-zinc-300">
-                    EF Core, SQL Server, SQLite, JWT, OIDC
-                  </span>
-                </div>
-                <div>
-                  <span className="text-emerald-400">Tools:</span>{' '}
-                  <span className="text-zinc-300">
-                    Git, GitHub Actions, xUnit, Vitest, Postman
-                  </span>
-                </div>
+              <div className="divide-y divide-zinc-800/70 p-5 sm:p-6">
+                {STACK_GROUPS.map((group) => {
+                  const GroupIcon = group.icon
+                  return (
+                    <div key={group.category} className="py-4 first:pt-0 last:pb-0">
+                      <div className="mb-3 flex items-center gap-2 font-mono text-xs font-medium text-emerald-400">
+                        <GroupIcon className="h-3.5 w-3.5" />
+                        <span>{group.category}</span>
+                      </div>
+                      <div className="flex flex-wrap gap-2">
+                        {group.items.map((item) => {
+                          const ItemIcon = item.icon
+                          return (
+                            <span
+                              key={item.name}
+                              className="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900/80 px-3 py-1.5 font-mono text-xs text-zinc-200 transition-colors hover:border-emerald-500/40 hover:bg-zinc-900"
+                            >
+                              {item.img ? (
+                                <img
+                                  src={item.img}
+                                  alt={item.name}
+                                  className={`h-3.5 w-3.5 object-contain ${item.invert ? 'brightness-0 invert' : ''}`}
+                                />
+                              ) : (
+                                <ItemIcon className={`h-3.5 w-3.5 ${item.color}`} />
+                              )}
+                              <span>{item.name}</span>
+                            </span>
+                          )
+                        })}
+                      </div>
+                    </div>
+                  )
+                })}
               </div>
             </div>
           </div>
