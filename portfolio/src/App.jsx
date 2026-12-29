@@ -19,6 +19,8 @@ import {
   Workflow,
   Sparkles,
   BarChart3,
+  Cloud,
+  Globe,
 } from 'lucide-react'
 import profileImg from './assets/profile.png'
 
@@ -164,6 +166,7 @@ const STACK_GROUPS = [
     icon: Database,
     items: [
       { name: 'EF Core', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg' },
+      { name: 'PostgreSQL', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg' },
       { name: 'SQL Server', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg', invert: true },
       { name: 'SQLite', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg' },
       { name: 'JWT', icon: KeyRound, color: 'text-amber-400' },
@@ -179,6 +182,8 @@ const STACK_GROUPS = [
       { name: 'pytest', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg' },
       { name: 'Vitest', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg' },
       { name: 'Postman', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg' },
+      { name: 'Vercel', icon: Globe, color: 'text-zinc-200' },
+      { name: 'Render', icon: Cloud, color: 'text-emerald-400' },
       { name: 'Gemini', icon: Sparkles, color: 'text-sky-400' },
     ],
   },
