@@ -591,7 +591,7 @@ export default function App() {
                     </p>
 
                     {project.note && (
-                      <p className="inline-block rounded-lg border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 font-mono text-xs text-amber-300">
+                      <p className="font-mono text-xs text-white">
                         {project.note}
                       </p>
                     )}
