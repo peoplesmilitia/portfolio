@@ -65,7 +65,8 @@ const PROJECTS = [
     category: 'Full-Stack',
     tagline: 'JWT Auth • Property Search • Deployed on Vercel & Render',
     description:
-      'Full-stack rental booking platform featuring JWT authentication, property search & filtering, booking availability, and host analytics. Deployed with a React frontend on Vercel, Django REST API on Render, and Neon PostgreSQL. (Free-tier backend may take ~1 min to wake up on first load.)',
+      'Full-stack rental booking platform featuring JWT authentication, property search & filtering, booking availability, and host analytics. Deployed with a React frontend on Vercel, Django REST API on Render, and Neon PostgreSQL.',
+    note: 'Note: Free-tier backend may take ~1 min to wake up on first load.',
     stack: ['Django REST', 'React', 'PostgreSQL', 'JWT', 'Vercel', 'Render'],
     github: 'https://github.com/peoplesmilitia/earthbnb-django-react',
     demo: 'https://earthbnb-django-react.vercel.app',
@@ -588,6 +589,12 @@ export default function App() {
                     <p className="text-sm leading-relaxed text-zinc-400">
                       {project.description}
                     </p>
+
+                    {project.note && (
+                      <p className="font-mono text-[11px] text-zinc-500">
+                        {project.note}
+                      </p>
+                    )}
                   </div>
 
                   <div className="flex flex-wrap gap-2">
