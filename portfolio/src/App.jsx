@@ -64,9 +64,9 @@ const PROJECTS = [
     tagline: 'JWT Auth • Property Search • Host Analytics',
     description:
       'Full-stack rental booking platform featuring JWT authentication, property search & filtering, booking availability, and host analytics.',
-    stack: ['Django REST', 'React', 'SQLite', 'JWT'],
+    stack: ['Django REST', 'React', 'PostgreSQL', 'JWT'],
     github: 'https://github.com/peoplesmilitia/earthbnb-django-react',
-    demo: '',
+    demo: 'https://earthbnb-django-react.vercel.app',
     preview: '/previews/earthbnb.gif',
   },
   {
@@ -604,7 +604,7 @@ export default function App() {
                         rel="noreferrer"
                         className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-4 py-2 text-xs font-medium text-zinc-950 hover:bg-emerald-400 transition-colors"
                       >
-                        Live Demo
+                        Open App
                         <ExternalLink className="h-3.5 w-3.5" />
                       </a>
                     )}
