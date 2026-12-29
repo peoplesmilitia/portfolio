@@ -61,10 +61,10 @@ const PROJECTS = [
   {
     title: 'EarthBnB',
     category: 'Full-Stack',
-    tagline: 'JWT Auth • Property Search • Host Analytics',
+    tagline: 'JWT Auth • Property Search • Deployed on Vercel & Render',
     description:
-      'Full-stack rental booking platform featuring JWT authentication, property search & filtering, booking availability, and host analytics.',
-    stack: ['Django REST', 'React', 'PostgreSQL', 'JWT'],
+      'Full-stack rental booking platform featuring JWT authentication, property search & filtering, booking availability, and host analytics. Deployed with a React frontend on Vercel, Django REST API on Render, and Neon PostgreSQL.',
+    stack: ['Django REST', 'React', 'PostgreSQL', 'JWT', 'Vercel', 'Render'],
     github: 'https://github.com/peoplesmilitia/earthbnb-django-react',
     demo: 'https://earthbnb-django-react.vercel.app',
     preview: '/previews/earthbnb.gif',
@@ -643,7 +643,7 @@ export default function App() {
                     I&apos;m a Software Development student at NAIT based in Edmonton, looking for a Summer 2027 internship.
                   </p>
                   <p>
-                    I build full stack web apps, backend APIs, and cross platform mobile apps, and I also enjoy digging into data analysis and writing tests that keep things reliable. Most of my work lives in C#, Python, and JavaScript, and I like keeping code clean, readable, and practical.
+                    I build and deploy full stack web apps, backend APIs, and cross platform mobile apps, and I also enjoy digging into data analysis and writing tests that keep things reliable. Most of my work lives in C#, Python, and JavaScript, and I like keeping code clean, readable, and practical.
                   </p>
                 </div>
               </div>
