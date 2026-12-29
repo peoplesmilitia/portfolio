@@ -100,7 +100,7 @@ const PROJECTS = [
     tagline: 'Offline-First Sync • Earnings & Proof Records',
     description:
       'Cross-platform mobile app for tracking gig work, earnings, and proof records with token-based auth and offline-first sync.',
-    stack: ['React Native', 'Expo', 'AsyncStorage', 'REST API'],
+    stack: ['React Native', 'Expo', 'REST API'],
     github: 'https://github.com/peoplesmilitia/gig-tracker-react-native',
     demo: '',
     preview: '/previews/gig-economy-ui.gif',
