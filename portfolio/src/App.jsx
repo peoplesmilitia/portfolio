@@ -97,9 +97,9 @@ const PROJECTS = [
   {
     title: 'Gig Economy Tracker',
     category: 'Mobile',
-    tagline: 'Token-Based Auth • Earnings & Proof Records',
+    tagline: 'Route Guards • 401 Session Handling • Work-Proof Photos',
     description:
-      'Cross-platform mobile app for tracking gig work, earnings, and proof records with token-based authentication and REST API integration.',
+      'Cross-platform React Native (Expo) app for tracking shifts, earnings, and work-proof photos with route guards, form validation, and HTTP 401 session-expiry handling via REST API integration.',
     stack: ['React Native', 'Expo', 'REST API'],
     github: 'https://github.com/peoplesmilitia/gig-tracker-react-native',
     demo: '',
