@@ -380,7 +380,7 @@ export default function App() {
                   View Projects
                 </a>
                 <a
-                  href="/resume.pdf"
+                  href="/Aviral-Singh-Resume-2027.pdf"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-5 py-2.5 text-sm font-medium text-emerald-300 hover:bg-emerald-500/20 transition-colors"
@@ -834,7 +834,7 @@ export default function App() {
             04 // Contact
           </p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white">
-            Let's Connect
+            Let&apos;s Connect
           </h2>
           <p className="mx-auto mt-3 max-w-md text-sm text-zinc-400">
             Currently looking for a Summer 2027 Software Developer Internship.
