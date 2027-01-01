@@ -108,9 +108,9 @@ const PROJECTS = [
   {
     title: 'IMDb Revenue Analysis',
     category: 'Data',
-    tagline: 'Exploratory Data Analysis • Top 1,000 Films',
+    tagline: 'Explanatory Data Analysis • Top 1,000 Films',
     description:
-      'Exploratory data analysis examining box office revenue and critic reviews across genres in the IMDb Top 1,000 dataset.',
+      'Explanatory data analysis examining box office revenue and critic reviews across genres in the IMDb Top 1,000 dataset.',
     stack: ['Python', 'pandas', 'NumPy', 'Matplotlib'],
     github: 'https://github.com/peoplesmilitia/imdb-revenue-analysis-python',
     demo: '',
